@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-11-29T08:30:24+01:00",
+  "synced_at": "2026-11-29T10:00:24+01:00",
   "sync_date": "2026-11-29",
   "token_days_left": 29.2,
   "metrics": {
@@ -58,7 +58,7 @@
       },
       {
         "name": "November Step Month",
-        "current": 195119,
+        "current": 195231,
         "goal": 300000,
         "unit": "Schritte",
         "days_remaining": 1,
