@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-11-29T10:00:24+01:00",
+  "synced_at": "2026-11-29T16:00:32+01:00",
   "sync_date": "2026-11-29",
-  "token_days_left": 29.2,
+  "token_days_left": 30.0,
   "metrics": {
     "sleep_hours": 7.9,
     "sleep_score": 89,
@@ -10,7 +10,7 @@
     "hrv_weekly_avg": 36,
     "hrv_balanced_low": 36,
     "hrv_balanced_high": 46,
-    "stress": 18,
+    "stress": 25,
     "resting_hr": 59,
     "body_battery": 79,
     "training_readiness": 94,
@@ -58,11 +58,11 @@
       },
       {
         "name": "November Step Month",
-        "current": 195231,
+        "current": 199703,
         "goal": 300000,
         "unit": "Schritte",
         "days_remaining": 1,
-        "pct": 65
+        "pct": 67
       },
       {
         "name": "November Time to Run",
