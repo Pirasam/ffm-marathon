@@ -1,19 +1,19 @@
 {
-  "synced_at": "2026-11-30T06:58:24+01:00",
+  "synced_at": "2026-11-30T08:30:27+01:00",
   "sync_date": "2026-11-30",
-  "token_days_left": 29.4,
+  "token_days_left": 29.3,
   "metrics": {
-    "sleep_hours": 7.9,
-    "sleep_score": 89,
-    "hrv_status": "BALANCED",
-    "hrv_value": 37,
-    "hrv_weekly_avg": 36,
+    "sleep_hours": 5.9,
+    "sleep_score": 74,
+    "hrv_status": "UNBALANCED",
+    "hrv_value": 32,
+    "hrv_weekly_avg": 35,
     "hrv_balanced_low": 36,
     "hrv_balanced_high": 46,
-    "stress": 33,
-    "resting_hr": 63,
-    "body_battery": 24,
-    "training_readiness": null,
+    "stress": 24,
+    "resting_hr": 62,
+    "body_battery": 58,
+    "training_readiness": 81,
     "recent_activities": [],
     "last_run": null,
     "weekly_running": {},
@@ -58,7 +58,7 @@
       },
       {
         "name": "November Step Month",
-        "current": 201847,
+        "current": 202413,
         "goal": 300000,
         "unit": "Schritte",
         "days_remaining": 0,
@@ -2674,7 +2674,7 @@
     "hrv": [
       {
         "d": "2026-11-30",
-        "v": 37
+        "v": 32
       },
       {
         "d": "2026-11-29",
@@ -2796,7 +2796,7 @@
     "rhr": [
       {
         "d": "2026-11-30",
-        "v": 63
+        "v": 62
       },
       {
         "d": "2026-11-29",
