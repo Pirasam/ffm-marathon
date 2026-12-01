@@ -1,12 +1,17 @@
 {
   "profile": "samuel",
-  "checked_at": "2026-12-01T10:00:31+01:00",
-  "ok": true,
+  "checked_at": "2026-12-01T13:00:33+01:00",
+  "ok": false,
   "issues": [
     {
       "sev": "warn",
       "code": "missing",
       "msg": "Laufdynamik fehlt in den Daten."
+    },
+    {
+      "sev": "error",
+      "code": "page",
+      "msg": "Selbsttest der Seite lief nicht (Skriptfehler oder Chart.js nicht geladen)."
     }
   ]
 }
