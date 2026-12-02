@@ -1,6 +1,6 @@
 {
-  "synced_at": "2026-12-01T19:45:23+01:00",
-  "sync_date": "2026-12-01",
+  "synced_at": "2026-12-02T07:13:21+01:00",
+  "sync_date": "2026-12-02",
   "token_days_left": null,
   "metrics": {
     "sleep_hours": 7.4,
@@ -10,10 +10,10 @@
     "hrv_weekly_avg": 27,
     "hrv_balanced_low": 29,
     "hrv_balanced_high": 32,
-    "stress": 29,
-    "resting_hr": 61,
+    "stress": null,
+    "resting_hr": null,
     "body_battery": 68,
-    "training_readiness": 77,
+    "training_readiness": null,
     "recent_activities": [
       {
         "name": "Pilates",
@@ -81,7 +81,7 @@
         "current": 83.3,
         "goal": 300.0,
         "unit": "km",
-        "days_remaining": 30,
+        "days_remaining": 29,
         "pct": 28
       },
       {
@@ -89,7 +89,7 @@
         "current": 5.5,
         "goal": 148.1,
         "unit": "km",
-        "days_remaining": 30,
+        "days_remaining": 29,
         "pct": 4
       }
     ],
@@ -108,7 +108,7 @@
     "cycle": {
       "tracked": true,
       "start_date": "2026-11-17",
-      "day_in_cycle": 15,
+      "day_in_cycle": 16,
       "phase": "fruchtbar",
       "phase_raw": 3,
       "period_length": 6,
@@ -116,10 +116,10 @@
       "cycle_type": "REGULAR",
       "fertile_window_start": 10,
       "fertile_window_length": 7,
-      "days_until_next_phase": 2,
-      "next_period_in_days": 13,
+      "days_until_next_phase": 1,
+      "next_period_in_days": 12,
       "next_period_date": "2026-12-14",
-      "next_follicular_in_days": 19
+      "next_follicular_in_days": 18
     },
     "_errors": [],
     "vo2max_carried": true,
@@ -586,7 +586,7 @@
       "ref_dist": 5.3,
       "fit_a": 97.77,
       "fit_b": 0.4323,
-      "generated": "2026-12-01",
+      "generated": "2026-12-02",
       "vo2max": [
         {
           "m": "2025-11",
@@ -1138,7 +1138,7 @@
           "gct": 306.0
         }
       ],
-      "generated": "2026-12-01"
+      "generated": "2026-12-02"
     },
     "threshold": [
       {
@@ -1189,6 +1189,10 @@
   },
   "history": {
     "hrv": [
+      {
+        "d": "2026-12-02",
+        "v": 27
+      },
       {
         "d": "2026-12-01",
         "v": 27
@@ -1304,10 +1308,6 @@
       {
         "d": "2026-11-03",
         "v": 29
-      },
-      {
-        "d": "2026-11-02",
-        "v": 28
       }
     ],
     "rhr": [
@@ -1812,6 +1812,10 @@
     ],
     "vo2max": [
       {
+        "d": "2026-12-02",
+        "v": 39.2
+      },
+      {
         "d": "2026-12-01",
         "v": 39.2
       },
@@ -2045,10 +2049,6 @@
       },
       {
         "d": "2026-09-29",
-        "v": 39.1
-      },
-      {
-        "d": "2026-09-28",
         "v": 39.1
       }
     ],
