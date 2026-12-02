@@ -1,19 +1,19 @@
 {
-  "synced_at": "2026-12-01T20:30:34+01:00",
-  "sync_date": "2026-12-01",
-  "token_days_left": 29.5,
+  "synced_at": "2026-12-02T06:58:18+01:00",
+  "sync_date": "2026-12-02",
+  "token_days_left": 29.1,
   "metrics": {
-    "sleep_hours": 8.7,
-    "sleep_score": 90,
+    "sleep_hours": 6.9,
+    "sleep_score": 77,
     "hrv_status": "UNBALANCED",
-    "hrv_value": 39,
+    "hrv_value": 35,
     "hrv_weekly_avg": 35,
     "hrv_balanced_low": 36,
     "hrv_balanced_high": 46,
-    "stress": 24,
+    "stress": 21,
     "resting_hr": 59,
-    "body_battery": 87,
-    "training_readiness": 91,
+    "body_battery": 77,
+    "training_readiness": 83,
     "recent_activities": [],
     "last_run": null,
     "weekly_running": {},
@@ -43,8 +43,7 @@
       "2026-09-10": 89.9,
       "2026-09-07": 90.2,
       "2026-09-05": 90.2,
-      "2026-09-04": 90.1,
-      "2026-09-02": 89.6
+      "2026-09-04": 90.1
     },
     "vo2max": 43.5,
     "challenges": [
@@ -53,7 +52,7 @@
         "current": 193.8,
         "goal": 300.0,
         "unit": "km",
-        "days_remaining": 30,
+        "days_remaining": 29,
         "pct": 65
       }
     ],
@@ -1183,7 +1182,7 @@
       "ref_dist": 9.2,
       "fit_a": 62.72,
       "fit_b": 0.5995,
-      "generated": "2026-12-01",
+      "generated": "2026-12-02",
       "vo2max": [
         {
           "m": "2025-09",
@@ -2474,7 +2473,7 @@
           "gct": 306.0
         }
       ],
-      "generated": "2026-12-01"
+      "generated": "2026-12-02"
     },
     "threshold": [
       {
@@ -2630,6 +2629,10 @@
   "history": {
     "hrv": [
       {
+        "d": "2026-12-02",
+        "v": 35
+      },
+      {
         "d": "2026-12-01",
         "v": 39
       },
@@ -2744,13 +2747,13 @@
       {
         "d": "2026-11-03",
         "v": 44
-      },
-      {
-        "d": "2026-11-02",
-        "v": 36
       }
     ],
     "rhr": [
+      {
+        "d": "2026-12-02",
+        "v": 59
+      },
       {
         "d": "2026-12-01",
         "v": 59
@@ -2866,10 +2869,6 @@
       {
         "d": "2026-11-03",
         "v": 55
-      },
-      {
-        "d": "2026-11-02",
-        "v": 60
       }
     ],
     "weight": [
@@ -3792,6 +3791,10 @@
     ],
     "vo2max": [
       {
+        "d": "2026-12-02",
+        "v": 43.5
+      },
+      {
         "d": "2026-12-01",
         "v": 43.5
       },
@@ -4025,10 +4028,6 @@
       },
       {
         "d": "2026-10-04",
-        "v": 43.6
-      },
-      {
-        "d": "2026-10-03",
         "v": 43.6
       }
     ],
