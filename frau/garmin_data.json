@@ -1,19 +1,19 @@
 {
-  "synced_at": "2026-12-02T07:13:21+01:00",
+  "synced_at": "2026-12-02T17:15:21+01:00",
   "sync_date": "2026-12-02",
   "token_days_left": null,
   "metrics": {
-    "sleep_hours": 7.4,
-    "sleep_score": 79,
+    "sleep_hours": 7.7,
+    "sleep_score": 78,
     "hrv_status": "LOW",
-    "hrv_value": 27,
+    "hrv_value": 26,
     "hrv_weekly_avg": 27,
     "hrv_balanced_low": 29,
     "hrv_balanced_high": 32,
-    "stress": null,
-    "resting_hr": null,
-    "body_battery": 68,
-    "training_readiness": null,
+    "stress": 29,
+    "resting_hr": 61,
+    "body_battery": 62,
+    "training_readiness": 76,
     "recent_activities": [
       {
         "name": "Pilates",
@@ -1191,7 +1191,7 @@
     "hrv": [
       {
         "d": "2026-12-02",
-        "v": 27
+        "v": 26
       },
       {
         "d": "2026-12-01",
@@ -1312,6 +1312,10 @@
     ],
     "rhr": [
       {
+        "d": "2026-12-02",
+        "v": 61
+      },
+      {
         "d": "2026-12-01",
         "v": 61
       },
@@ -1426,10 +1430,6 @@
       {
         "d": "2026-11-03",
         "v": 58
-      },
-      {
-        "d": "2026-11-02",
-        "v": 57
       }
     ],
     "weight": [
