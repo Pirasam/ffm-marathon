@@ -1,6 +1,6 @@
 {
-  "synced_at": "2026-12-02T19:45:23+01:00",
-  "sync_date": "2026-12-02",
+  "synced_at": "2026-12-03T07:13:20+01:00",
+  "sync_date": "2026-12-03",
   "token_days_left": null,
   "metrics": {
     "sleep_hours": 7.7,
@@ -10,10 +10,10 @@
     "hrv_weekly_avg": 27,
     "hrv_balanced_low": 29,
     "hrv_balanced_high": 32,
-    "stress": 30,
-    "resting_hr": 61,
+    "stress": null,
+    "resting_hr": null,
     "body_battery": 62,
-    "training_readiness": 76,
+    "training_readiness": null,
     "recent_activities": [
       {
         "name": "Pilates",
@@ -81,7 +81,7 @@
         "current": 83.3,
         "goal": 300.0,
         "unit": "km",
-        "days_remaining": 29,
+        "days_remaining": 28,
         "pct": 28
       },
       {
@@ -89,7 +89,7 @@
         "current": 5.5,
         "goal": 148.1,
         "unit": "km",
-        "days_remaining": 29,
+        "days_remaining": 28,
         "pct": 4
       }
     ],
@@ -108,18 +108,18 @@
     "cycle": {
       "tracked": true,
       "start_date": "2026-11-17",
-      "day_in_cycle": 16,
-      "phase": "fruchtbar",
-      "phase_raw": 3,
+      "day_in_cycle": 17,
+      "phase": "luteal",
+      "phase_raw": 4,
       "period_length": 6,
       "predicted_cycle_length": 27,
       "cycle_type": "REGULAR",
       "fertile_window_start": 10,
       "fertile_window_length": 7,
-      "days_until_next_phase": 1,
-      "next_period_in_days": 12,
+      "days_until_next_phase": 11,
+      "next_period_in_days": 11,
       "next_period_date": "2026-12-14",
-      "next_follicular_in_days": 18
+      "next_follicular_in_days": 17
     },
     "_errors": [],
     "vo2max_carried": true,
@@ -586,7 +586,7 @@
       "ref_dist": 5.3,
       "fit_a": 97.77,
       "fit_b": 0.4323,
-      "generated": "2026-12-02",
+      "generated": "2026-12-03",
       "vo2max": [
         {
           "m": "2025-11",
@@ -639,7 +639,7 @@
         },
         {
           "m": "2026-12",
-          "pace_s": 593,
+          "pace_s": 605,
           "ref": 144
         }
       ],
@@ -1138,7 +1138,7 @@
           "gct": 306.0
         }
       ],
-      "generated": "2026-12-02"
+      "generated": "2026-12-03"
     },
     "threshold": [
       {
@@ -1189,6 +1189,10 @@
   },
   "history": {
     "hrv": [
+      {
+        "d": "2026-12-03",
+        "v": 26
+      },
       {
         "d": "2026-12-02",
         "v": 26
@@ -1304,10 +1308,6 @@
       {
         "d": "2026-11-04",
         "v": 26
-      },
-      {
-        "d": "2026-11-03",
-        "v": 29
       }
     ],
     "rhr": [
@@ -1812,6 +1812,10 @@
     ],
     "vo2max": [
       {
+        "d": "2026-12-03",
+        "v": 39.2
+      },
+      {
         "d": "2026-12-02",
         "v": 39.2
       },
@@ -2045,10 +2049,6 @@
       },
       {
         "d": "2026-09-30",
-        "v": 39.1
-      },
-      {
-        "d": "2026-09-29",
         "v": 39.1
       }
     ],
