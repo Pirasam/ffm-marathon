@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-04T10:15:25+01:00",
+  "synced_at": "2026-12-04T12:15:16+01:00",
   "sync_date": "2026-12-04",
   "token_days_left": null,
   "metrics": {
@@ -13,8 +13,17 @@
     "stress": 25,
     "resting_hr": 63,
     "body_battery": 62,
-    "training_readiness": 76,
+    "training_readiness": 62,
     "recent_activities": [
+      {
+        "name": "Frankfurt am Main Laufen",
+        "type": "running",
+        "date": "2026-12-04",
+        "distance_km": 4.4,
+        "duration_min": 41,
+        "pace_min_km": 9.41,
+        "avg_hr": 146.0
+      },
       {
         "name": "Pilates",
         "type": "pilates",
@@ -37,26 +46,33 @@
     "last_run": {
       "name": "Frankfurt am Main Laufen",
       "type": "running",
-      "date": "2026-11-22",
-      "distance_km": 3.9,
-      "duration_min": 37,
-      "pace_min_km": 9.38,
-      "avg_hr": 145.0
+      "date": "2026-12-04",
+      "distance_km": 4.4,
+      "duration_min": 41,
+      "pace_min_km": 9.41,
+      "avg_hr": 146.0
     },
-    "weekly_running": {},
+    "weekly_running": {
+      "2026-W49": 4.4
+    },
     "run_dynamics": {
-      "date": "2026-11-22",
-      "distance_km": 3.9,
-      "cadence": 158.0,
-      "stride_length": 67.0,
-      "vertical_oscillation": 7.6,
-      "vertical_ratio": 11.3,
-      "ground_contact_time": 306.0,
+      "date": "2026-12-04",
+      "distance_km": 4.4,
+      "cadence": 145.0,
+      "stride_length": 74.0,
+      "vertical_oscillation": 7.8,
+      "vertical_ratio": 10.7,
+      "ground_contact_time": 321.0,
       "ground_contact_balance": null,
-      "avg_power": 176.0,
-      "performance_condition": -5,
+      "avg_power": 199.0,
+      "performance_condition": 0,
       "step_speed_loss_pct": null,
       "history": {
+        "2026-12-04": {
+          "cadence": 145.0,
+          "vertical_ratio": 10.7,
+          "gct": 321.0
+        },
         "2026-11-22": {
           "cadence": 158.0,
           "vertical_ratio": 11.3,
@@ -74,15 +90,15 @@
       "2026-09-17": 67.4,
       "2026-09-07": 66.9
     },
-    "vo2max": 39.2,
+    "vo2max": 39.6,
     "challenges": [
       {
         "name": "2026 Running - Stage 4",
-        "current": 83.3,
+        "current": 87.7,
         "goal": 300.0,
         "unit": "km",
         "days_remaining": 27,
-        "pct": 28
+        "pct": 29
       },
       {
         "name": "2026 Walking - Stage 4",
@@ -122,7 +138,6 @@
       "next_follicular_in_days": 16
     },
     "_errors": [],
-    "vo2max_carried": true,
     "efficiency": {
       "runs": [
         {
@@ -134,8 +149,8 @@
           "hf": 148.0,
           "maxhf": 165.0,
           "ei": 75.74,
-          "ei_corr": 75.67,
-          "dev": -1.8
+          "ei_corr": 75.68,
+          "dev": -1.7
         },
         {
           "date": "2026-02-01",
@@ -146,7 +161,7 @@
           "hf": 143.0,
           "maxhf": 173.0,
           "ei": 81.4,
-          "ei_corr": 81.29,
+          "ei_corr": 81.31,
           "dev": 5.1
         },
         {
@@ -158,7 +173,7 @@
           "hf": 148.0,
           "maxhf": 162.0,
           "ei": 84.86,
-          "ei_corr": 84.53,
+          "ei_corr": 84.57,
           "dev": 4.1
         },
         {
@@ -170,7 +185,7 @@
           "hf": 153.0,
           "maxhf": 176.0,
           "ei": 79.22,
-          "ei_corr": 79.07,
+          "ei_corr": 79.09,
           "dev": -2.8
         },
         {
@@ -182,8 +197,8 @@
           "hf": 150.0,
           "maxhf": 180.0,
           "ei": 79.67,
-          "ei_corr": 79.53,
-          "dev": -0.6
+          "ei_corr": 79.55,
+          "dev": -0.5
         },
         {
           "date": "2026-04-25",
@@ -194,8 +209,8 @@
           "hf": 148.0,
           "maxhf": 164.0,
           "ei": 84.46,
-          "ei_corr": 84.13,
-          "dev": 3.8
+          "ei_corr": 84.17,
+          "dev": 3.9
         },
         {
           "date": "2026-04-28",
@@ -206,8 +221,8 @@
           "hf": 146.0,
           "maxhf": 169.0,
           "ei": 80.14,
-          "ei_corr": 79.95,
-          "dev": 2.3
+          "ei_corr": 79.98,
+          "dev": 2.4
         },
         {
           "date": "2026-05-01",
@@ -218,7 +233,7 @@
           "hf": 158.0,
           "maxhf": 179.0,
           "ei": 78.35,
-          "ei_corr": 78.2,
+          "ei_corr": 78.22,
           "dev": -6.7
         },
         {
@@ -230,8 +245,8 @@
           "hf": 137.0,
           "maxhf": 161.0,
           "ei": 74.67,
-          "ei_corr": 74.5,
-          "dev": 5.0
+          "ei_corr": 74.53,
+          "dev": 5.1
         },
         {
           "date": "2026-07-01",
@@ -242,7 +257,7 @@
           "hf": 140.0,
           "maxhf": 162.0,
           "ei": 71.71,
-          "ei_corr": 71.67,
+          "ei_corr": 71.68,
           "dev": 1.2
         },
         {
@@ -254,7 +269,7 @@
           "hf": 143.0,
           "maxhf": 159.0,
           "ei": 74.27,
-          "ei_corr": 74.18,
+          "ei_corr": 74.2,
           "dev": 0.7
         },
         {
@@ -279,7 +294,7 @@
           "maxhf": 180.0,
           "ei": 68.8,
           "ei_corr": 68.92,
-          "dev": -2.0
+          "dev": -1.9
         },
         {
           "date": "2026-07-25",
@@ -291,7 +306,7 @@
           "maxhf": 158.0,
           "ei": 66.85,
           "ei_corr": 66.84,
-          "dev": -3.9
+          "dev": -3.8
         },
         {
           "date": "2026-07-30",
@@ -302,7 +317,7 @@
           "hf": 135.0,
           "maxhf": 154.0,
           "ei": 72.0,
-          "ei_corr": 71.97,
+          "ei_corr": 71.98,
           "dev": 4.8
         },
         {
@@ -314,8 +329,8 @@
           "hf": 140.0,
           "maxhf": 155.0,
           "ei": 73.14,
-          "ei_corr": 73.07,
-          "dev": 2.0
+          "ei_corr": 73.09,
+          "dev": 2.1
         },
         {
           "date": "2026-08-14",
@@ -326,8 +341,8 @@
           "hf": 140.0,
           "maxhf": 157.0,
           "ei": 71.29,
-          "ei_corr": 71.2,
-          "dev": 0.9
+          "ei_corr": 71.22,
+          "dev": 1.0
         },
         {
           "date": "2026-08-16",
@@ -338,7 +353,7 @@
           "hf": 137.0,
           "maxhf": 156.0,
           "ei": 70.44,
-          "ei_corr": 70.53,
+          "ei_corr": 70.52,
           "dev": 2.5
         },
         {
@@ -351,7 +366,7 @@
           "maxhf": 164.0,
           "ei": 69.2,
           "ei_corr": 69.23,
-          "dev": 1.7
+          "dev": 1.8
         },
         {
           "date": "2026-08-23",
@@ -374,7 +389,7 @@
           "hf": 141.0,
           "maxhf": 160.0,
           "ei": 72.06,
-          "ei_corr": 72.19,
+          "ei_corr": 72.18,
           "dev": 0.7
         },
         {
@@ -387,7 +402,7 @@
           "maxhf": null,
           "ei": 71.62,
           "ei_corr": 71.67,
-          "dev": -0.3
+          "dev": -0.2
         },
         {
           "date": "2026-09-06",
@@ -398,8 +413,8 @@
           "hf": 143.0,
           "maxhf": null,
           "ei": 70.77,
-          "ei_corr": 70.97,
-          "dev": -1.5
+          "ei_corr": 70.96,
+          "dev": -1.4
         },
         {
           "date": "2026-09-11",
@@ -411,7 +426,7 @@
           "maxhf": null,
           "ei": 71.1,
           "ei_corr": 71.2,
-          "dev": -2.7
+          "dev": -2.6
         },
         {
           "date": "2026-09-27",
@@ -423,7 +438,7 @@
           "maxhf": null,
           "ei": 67.11,
           "ei_corr": 67.16,
-          "dev": -8.0
+          "dev": -7.9
         },
         {
           "date": "2026-10-04",
@@ -458,8 +473,8 @@
           "hf": 144.0,
           "maxhf": null,
           "ei": 74.79,
-          "ei_corr": 74.92,
-          "dev": 0.3
+          "ei_corr": 74.91,
+          "dev": 0.4
         },
         {
           "date": "2026-10-13",
@@ -470,8 +485,8 @@
           "hf": 144.0,
           "maxhf": null,
           "ei": 70.49,
-          "ei_corr": 70.59,
-          "dev": -2.4
+          "ei_corr": 70.58,
+          "dev": -2.3
         },
         {
           "date": "2026-10-15",
@@ -482,7 +497,7 @@
           "hf": 149.0,
           "maxhf": null,
           "ei": 74.36,
-          "ei_corr": 74.28,
+          "ei_corr": 74.29,
           "dev": -3.3
         },
         {
@@ -494,7 +509,7 @@
           "hf": 137.0,
           "maxhf": null,
           "ei": 78.18,
-          "ei_corr": 78.47,
+          "ei_corr": 78.45,
           "dev": 7.1
         },
         {
@@ -507,7 +522,7 @@
           "maxhf": null,
           "ei": 75.07,
           "ei_corr": 75.12,
-          "dev": -2.2
+          "dev": -2.1
         },
         {
           "date": "2026-10-27",
@@ -519,7 +534,7 @@
           "maxhf": null,
           "ei": 77.55,
           "ei_corr": 77.58,
-          "dev": 0.0
+          "dev": 0.1
         },
         {
           "date": "2026-11-01",
@@ -530,8 +545,8 @@
           "hf": 143.0,
           "maxhf": null,
           "ei": 73.22,
-          "ei_corr": 73.48,
-          "dev": 0.0
+          "ei_corr": 73.46,
+          "dev": 0.1
         },
         {
           "date": "2026-11-06",
@@ -542,8 +557,8 @@
           "hf": 150.0,
           "maxhf": null,
           "ei": 71.67,
-          "ei_corr": 71.6,
-          "dev": -5.8
+          "ei_corr": 71.61,
+          "dev": -5.7
         },
         {
           "date": "2026-11-08",
@@ -554,7 +569,7 @@
           "hf": 144.0,
           "maxhf": null,
           "ei": 73.75,
-          "ei_corr": 74.1,
+          "ei_corr": 74.07,
           "dev": -0.3
         },
         {
@@ -566,7 +581,7 @@
           "hf": 144.0,
           "maxhf": null,
           "ei": 75.21,
-          "ei_corr": 75.2,
+          "ei_corr": 75.21,
           "dev": 0.6
         },
         {
@@ -578,14 +593,26 @@
           "hf": 145.0,
           "maxhf": null,
           "ei": 73.52,
-          "ei_corr": 73.42,
+          "ei_corr": 73.43,
           "dev": -1.1
+        },
+        {
+          "date": "2026-12-04",
+          "dist": 4.4,
+          "dur_min": 41.4,
+          "pace": 9.409,
+          "speed": 106.3,
+          "hf": 146.0,
+          "maxhf": null,
+          "ei": 72.81,
+          "ei_corr": 72.76,
+          "dev": -2.2
         }
       ],
-      "drift": 0.14,
-      "ref_dist": 5.3,
-      "fit_a": 97.77,
-      "fit_b": 0.4323,
+      "drift": 0.125,
+      "ref_dist": 5.2,
+      "fit_a": 97.86,
+      "fit_b": 0.432,
       "generated": "2026-12-04",
       "vo2max": [
         {
@@ -611,6 +638,10 @@
         {
           "m": "2026-11",
           "v": 39.3
+        },
+        {
+          "m": "2026-12",
+          "v": 39.6
         }
       ]
     },
@@ -639,14 +670,14 @@
         },
         {
           "m": "2026-12",
-          "pace_s": 605,
+          "pace_s": 606,
           "ref": 144
         }
       ],
       "aerobic_base_latest": {
-        "date": "2026-11-22",
-        "pace_s": 563,
-        "hf": 145.0
+        "date": "2026-12-04",
+        "pace_s": 565,
+        "hf": 146.0
       },
       "aerobic_base_raw": [
         {
@@ -838,6 +869,11 @@
           "date": "2026-11-22",
           "pace_s": 563,
           "hf": 145.0
+        },
+        {
+          "date": "2026-12-04",
+          "pace_s": 565,
+          "hf": 146.0
         }
       ],
       "economy": [
@@ -906,6 +942,12 @@
           "vr": 11.3,
           "gct": 309.6,
           "cad": 155.8
+        },
+        {
+          "m": "2026-12",
+          "vr": 10.7,
+          "gct": 321.0,
+          "cad": 145.0
         }
       ],
       "economy_raw": [
@@ -1136,6 +1178,12 @@
           "cadence": 158.0,
           "vertical_ratio": 11.3,
           "gct": 306.0
+        },
+        {
+          "d": "2026-12-04",
+          "cadence": 145.0,
+          "vertical_ratio": 10.7,
+          "gct": 321.0
         }
       ],
       "generated": "2026-12-04"
@@ -1497,7 +1545,7 @@
     "weekly_km": [
       {
         "w": "2026-W49",
-        "v": 0.0
+        "v": 4.4
       },
       {
         "w": "2026-W48",
@@ -1545,6 +1593,12 @@
       }
     ],
     "run_dyn": [
+      {
+        "d": "2026-12-04",
+        "cadence": 145.0,
+        "vertical_ratio": 10.7,
+        "gct": 321.0
+      },
       {
         "d": "2026-11-22",
         "cadence": 158.0,
@@ -1813,7 +1867,7 @@
     "vo2max": [
       {
         "d": "2026-12-04",
-        "v": 39.2
+        "v": 39.6
       },
       {
         "d": "2026-12-03",
@@ -2053,6 +2107,12 @@
       }
     ],
     "efficiency": [
+      {
+        "d": "2026-12-04",
+        "dist": 4.4,
+        "dur": 41.4,
+        "hf": 146.0
+      },
       {
         "d": "2026-11-22",
         "dist": 3.9,
@@ -2376,10 +2436,20 @@
       {
         "m": "2026-11",
         "v": 39.3
+      },
+      {
+        "m": "2026-12",
+        "v": 39.6
       }
     ],
     "durability": [],
     "perf_cond": [
+      {
+        "d": "2026-12-04",
+        "km": 4.4,
+        "start": 3,
+        "end": 0
+      },
       {
         "d": "2026-11-22",
         "km": 3.9,
