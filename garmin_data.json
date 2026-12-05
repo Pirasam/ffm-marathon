@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-05T08:30:22+01:00",
+  "synced_at": "2026-12-05T13:00:32+01:00",
   "sync_date": "2026-12-05",
-  "token_days_left": 29.1,
+  "token_days_left": 29.9,
   "metrics": {
     "sleep_hours": 8.5,
     "sleep_score": 88,
@@ -10,7 +10,7 @@
     "hrv_weekly_avg": 36,
     "hrv_balanced_low": 35,
     "hrv_balanced_high": 45,
-    "stress": 22,
+    "stress": 25,
     "resting_hr": 60,
     "body_battery": 79,
     "training_readiness": 95,
