@@ -1,19 +1,19 @@
 {
-  "synced_at": "2026-12-05T06:58:20+01:00",
+  "synced_at": "2026-12-05T08:30:22+01:00",
   "sync_date": "2026-12-05",
   "token_days_left": 29.1,
   "metrics": {
-    "sleep_hours": 7.2,
-    "sleep_score": 81,
+    "sleep_hours": 8.5,
+    "sleep_score": 88,
     "hrv_status": "BALANCED",
-    "hrv_value": 35,
+    "hrv_value": 36,
     "hrv_weekly_avg": 36,
-    "hrv_balanced_low": 36,
+    "hrv_balanced_low": 35,
     "hrv_balanced_high": 45,
-    "stress": 31,
-    "resting_hr": 64,
-    "body_battery": 51,
-    "training_readiness": null,
+    "stress": 22,
+    "resting_hr": 60,
+    "body_battery": 79,
+    "training_readiness": 95,
     "recent_activities": [],
     "last_run": null,
     "weekly_running": {},
@@ -2594,7 +2594,7 @@
     "hrv": [
       {
         "d": "2026-12-05",
-        "v": 35
+        "v": 36
       },
       {
         "d": "2026-12-04",
@@ -2716,7 +2716,7 @@
     "rhr": [
       {
         "d": "2026-12-05",
-        "v": 64
+        "v": 60
       },
       {
         "d": "2026-12-04",
