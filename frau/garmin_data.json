@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-06T07:13:21+01:00",
+  "synced_at": "2026-12-06T08:45:23+01:00",
   "sync_date": "2026-12-06",
   "token_days_left": null,
   "metrics": {
-    "sleep_hours": 9.4,
-    "sleep_score": 89,
+    "sleep_hours": 7.7,
+    "sleep_score": 86,
     "hrv_status": "LOW",
     "hrv_value": 26,
     "hrv_weekly_avg": 26,
@@ -12,8 +12,8 @@
     "hrv_balanced_high": 32,
     "stress": 20,
     "resting_hr": 60,
-    "body_battery": 46,
-    "training_readiness": null,
+    "body_battery": 72,
+    "training_readiness": 82,
     "recent_activities": [
       {
         "name": "Frankfurt am Main Laufen",
