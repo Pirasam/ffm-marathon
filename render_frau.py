@@ -608,7 +608,7 @@ def _progress_card(m, hist, hz, today):
         _chip("Läufe/Woche", _de(runs_4)),
         _chip("km/Woche", f"{km_4:.0f}"),
         _chip("Längster (4 Wo.)", f"{longest28:g} km"),
-        _chip("Effizienz", f"{ei_delta:+.0f} %" if ei_delta is not None else "–"),
+        _chip("Effizienz", f"{round(ei_delta):+d} %" if ei_delta is not None else "–"),
     ])
     bars = "".join(
         f'<div class="pw"><div class="pw-bar" style="height:{min(100, n / max(r["runs"], 1) * 70):.0f}%;'
