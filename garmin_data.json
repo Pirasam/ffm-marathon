@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-08T16:00:33+01:00",
+  "synced_at": "2026-12-08T17:30:20+01:00",
   "sync_date": "2026-12-08",
   "token_days_left": 29.6,
   "metrics": {
@@ -10,7 +10,7 @@
     "hrv_weekly_avg": 36,
     "hrv_balanced_low": 35,
     "hrv_balanced_high": 45,
-    "stress": 26,
+    "stress": 28,
     "resting_hr": 60,
     "body_battery": 80,
     "training_readiness": 88,
