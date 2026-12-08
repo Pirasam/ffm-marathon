@@ -1,19 +1,19 @@
 {
-  "synced_at": "2026-12-07T19:45:22+01:00",
-  "sync_date": "2026-12-07",
+  "synced_at": "2026-12-08T07:13:18+01:00",
+  "sync_date": "2026-12-08",
   "token_days_left": null,
   "metrics": {
-    "sleep_hours": 8.8,
-    "sleep_score": 83,
+    "sleep_hours": 7.5,
+    "sleep_score": 79,
     "hrv_status": "LOW",
-    "hrv_value": 26,
+    "hrv_value": 30,
     "hrv_weekly_avg": 26,
     "hrv_balanced_low": 28,
     "hrv_balanced_high": 32,
-    "stress": 30,
-    "resting_hr": 61,
-    "body_battery": 70,
-    "training_readiness": 80,
+    "stress": 21,
+    "resting_hr": 60,
+    "body_battery": 73,
+    "training_readiness": 77,
     "recent_activities": [
       {
         "name": "Frankfurt am Main Laufen",
@@ -82,7 +82,7 @@
         "current": 87.7,
         "goal": 300.0,
         "unit": "km",
-        "days_remaining": 24,
+        "days_remaining": 23,
         "pct": 29
       },
       {
@@ -90,7 +90,7 @@
         "current": 5.5,
         "goal": 148.1,
         "unit": "km",
-        "days_remaining": 24,
+        "days_remaining": 23,
         "pct": 4
       }
     ],
@@ -109,7 +109,7 @@
     "cycle": {
       "tracked": true,
       "start_date": "2026-11-17",
-      "day_in_cycle": 21,
+      "day_in_cycle": 22,
       "phase": "luteal",
       "phase_raw": 4,
       "period_length": 6,
@@ -117,10 +117,10 @@
       "cycle_type": "REGULAR",
       "fertile_window_start": 10,
       "fertile_window_length": 7,
-      "days_until_next_phase": 7,
-      "next_period_in_days": 7,
+      "days_until_next_phase": 6,
+      "next_period_in_days": 6,
       "next_period_date": "2026-12-14",
-      "next_follicular_in_days": 13
+      "next_follicular_in_days": 12
     },
     "_errors": [],
     "efficiency": {
@@ -598,7 +598,7 @@
       "ref_dist": 5.2,
       "fit_a": 97.86,
       "fit_b": 0.432,
-      "generated": "2026-12-07",
+      "generated": "2026-12-08",
       "vo2max": [
         {
           "m": "2025-11",
@@ -1171,7 +1171,7 @@
           "gct": 321.0
         }
       ],
-      "generated": "2026-12-07"
+      "generated": "2026-12-08"
     },
     "threshold": [
       {
@@ -1222,6 +1222,10 @@
   },
   "history": {
     "hrv": [
+      {
+        "d": "2026-12-08",
+        "v": 30
+      },
       {
         "d": "2026-12-07",
         "v": 26
@@ -1337,13 +1341,13 @@
       {
         "d": "2026-11-09",
         "v": 30
-      },
-      {
-        "d": "2026-11-08",
-        "v": 27
       }
     ],
     "rhr": [
+      {
+        "d": "2026-12-08",
+        "v": 60
+      },
       {
         "d": "2026-12-07",
         "v": 61
@@ -1458,10 +1462,6 @@
       },
       {
         "d": "2026-11-09",
-        "v": 59
-      },
-      {
-        "d": "2026-11-08",
         "v": 59
       }
     ],
@@ -1851,6 +1851,10 @@
     ],
     "vo2max": [
       {
+        "d": "2026-12-08",
+        "v": 39.6
+      },
+      {
         "d": "2026-12-07",
         "v": 39.6
       },
@@ -2084,10 +2088,6 @@
       },
       {
         "d": "2026-10-06",
-        "v": 39.3
-      },
-      {
-        "d": "2026-10-05",
         "v": 39.3
       }
     ],
