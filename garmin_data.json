@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-08T08:30:24+01:00",
+  "synced_at": "2026-12-08T10:00:28+01:00",
   "sync_date": "2026-12-08",
   "token_days_left": 29.9,
   "metrics": {
@@ -11,7 +11,7 @@
     "hrv_balanced_low": 35,
     "hrv_balanced_high": 45,
     "stress": 19,
-    "resting_hr": 62,
+    "resting_hr": 60,
     "body_battery": 80,
     "training_readiness": 88,
     "recent_activities": [],
@@ -2699,7 +2699,7 @@
     "rhr": [
       {
         "d": "2026-12-08",
-        "v": 62
+        "v": 60
       },
       {
         "d": "2026-12-07",
