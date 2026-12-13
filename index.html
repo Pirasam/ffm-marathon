@@ -8489,7 +8489,13 @@ document.addEventListener('DOMContentLoaded',()=>{
     const dn=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
     const mn=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
     const nd=new Date();
-    document.getElementById('gd-rec-date').textContent=`Heute · ${dn[nd.getDay()]}, ${nd.getDate()}. ${mn[nd.getMonth()]}`;
+    // Die Empfehlung wurde am Render-Tag (g.updated) erzeugt. Ist das nicht heute
+    // (Sync/Render hängt), deren Datum zeigen – sonst steht z.B. der Ruhetag vom
+    // Mittwoch als "Heute · Sonntag" über dem geplanten Longrun.
+    const ud=g.updated?new Date(g.updated+'T00:00:00'):null;
+    const recToday=!ud||ud.toDateString()===nd.toDateString();
+    const recD=recToday?nd:ud;
+    document.getElementById('gd-rec-date').textContent=`${recToday?'Heute':'Empfehlung vom'} · ${dn[recD.getDay()]}, ${recD.getDate()}. ${mn[recD.getMonth()]}`;
     const iMap={Leicht:['rgba(0,230,118,0.12)','#00a855'],Mittel:['rgba(139,92,246,0.12)','#7c3aed'],Hart:['rgba(255,107,87,0.12)','#d94f38'],Ruhe:['rgba(139,92,246,0.12)','#7c3aed'],Genesung:['rgba(255,107,87,0.12)','#b33d28']};
     const[bgc,tc]=iMap[g.training_intensity]||iMap.Mittel;
     const b=document.getElementById('gd-rec-badge');b.textContent=g.training_intensity||'Mittel';b.style.background=bgc;b.style.color=tc;
