@@ -303,7 +303,7 @@ def build_html(data):
     return PAGE.format(
         updated=esc(synced or today.isoformat()),
         weeks=weeks_to_race, days=days_to_race,
-        race=esc(RACE_NAME), race_date=RACE_DATE.strftime("%d.%m.%Y"),
+        race=esc(RACE_NAME), race_date=RACE_DATE.strftime("%d.%m.%Y"), race_iso=RACE_DATE.isoformat(),
         today_card=today_card, progress_card=progress_card, thr_card=thr_card,
         cycle_card=cycle_card, week_plan=week_plan,
         hr_zones_card=_hr_zones_card(hz),
@@ -826,9 +826,9 @@ ul.pgood li::marker{{color:#1f9d6b}} ul.ptodo li::marker{{color:#d9971a}}
 <div class="wrap">
   <header class="top">
     <h1>Carinas Halbmarathon 🏞️</h1>
-    <div class="count">
-      <div><b>{weeks}</b> <span>Wochen</span></div>
-      <div><b>{days}</b> <span>Tage</span></div>
+    <div class="count" data-race="{race_iso}">
+      <div><b id="cd-weeks">{weeks}</b> <span>Wochen</span></div>
+      <div><b id="cd-days">{days}</b> <span>Tage</span></div>
     </div>
     <div class="sub">Ziel: {race} · {race_date} · 21,1 km</div>
   </header>
@@ -882,6 +882,11 @@ ul.pgood li::marker{{color:#1f9d6b}} ul.ptodo li::marker{{color:#d9971a}}
 (function(){{var c=document.querySelector('.today');if(!c)return;
 var t=new Date(),iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
 if(c.dataset.day!==iso)c.querySelector('.today-stale').hidden=false;}})();
+// Countdown live rechnen – sonst bleibt er bei ausbleibendem Sync auf dem Render-Tag stehen.
+(function(){{var e=document.querySelector('.count[data-race]');if(!e)return;
+var r=e.dataset.race.split('-'),t=new Date(),
+d=Math.round((Date.UTC(+r[0],r[1]-1,+r[2])-Date.UTC(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);
+document.getElementById('cd-days').textContent=d;document.getElementById('cd-weeks').textContent=Math.floor(d/7);}})();
 </script>
 </body>
 </html>"""

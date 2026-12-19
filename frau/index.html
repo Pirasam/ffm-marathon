@@ -157,9 +157,9 @@ ul.pgood li::marker{color:#1f9d6b} ul.ptodo li::marker{color:#d9971a}
 <div class="wrap">
   <header class="top">
     <h1>Carinas Halbmarathon 🏞️</h1>
-    <div class="count">
-      <div><b>40</b> <span>Wochen</span></div>
-      <div><b>284</b> <span>Tage</span></div>
+    <div class="count" data-race="2027-09-19">
+      <div><b id="cd-weeks">40</b> <span>Wochen</span></div>
+      <div><b id="cd-days">284</b> <span>Tage</span></div>
     </div>
     <div class="sub">Ziel: Tegernsee-Halbmarathon · 19.09.2027 · 21,1 km</div>
   </header>
@@ -578,6 +578,11 @@ ist eine grobe Faustregel (~90 % der Schwellengeschwindigkeit) und setzt passend
 (function(){var c=document.querySelector('.today');if(!c)return;
 var t=new Date(),iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
 if(c.dataset.day!==iso)c.querySelector('.today-stale').hidden=false;})();
+// Countdown live rechnen – sonst bleibt er bei ausbleibendem Sync auf dem Render-Tag stehen.
+(function(){var e=document.querySelector('.count[data-race]');if(!e)return;
+var r=e.dataset.race.split('-'),t=new Date(),
+d=Math.round((Date.UTC(+r[0],r[1]-1,+r[2])-Date.UTC(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);
+document.getElementById('cd-days').textContent=d;document.getElementById('cd-weeks').textContent=Math.floor(d/7);})();
 </script>
 </body>
 </html>
