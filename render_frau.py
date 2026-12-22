@@ -213,8 +213,11 @@ def build_html(data):
           <div><b>{_fmt(npi)}</b><span>Tage bis zur Periode<br>(~{esc(next_period)})</span></div>
           <div><b>{_fmt(nfi)}</b><span>Tage bis zum nächsten<br>Follikel-Fenster</span></div>
         </div>
+        <p class="today-stale" hidden>Zyklusstand vom {today.strftime('%d.%m.')} – Phase und Tage sind inzwischen weitergelaufen, aktuell wieder nach dem nächsten Sync.</p>
       </section>"""
-        week_plan = _week_plan(pk, cycle, hz)
+        week_plan = _week_plan(pk, cycle, hz) + (
+            f'<p class="today-stale" hidden>Wochenplan vom {today.strftime("%d.%m.")} – '
+            f'passt eventuell nicht mehr zu deiner aktuellen Phase.</p>')
     else:
         cycle_card = """
       <section class="compass compass-empty">
@@ -878,10 +881,10 @@ ul.pgood li::marker{{color:#1f9d6b}} ul.ptodo li::marker{{color:#d9971a}}
   <footer>Automatisch aus Garmin &amp; Natural Cycles · Stand {updated}</footer>
 </div>
 <script>
-// Tagesempfehlung gilt nur fuer den Tag, an dem gerendert wurde.
+// Tagesempfehlung, Zyklusstand und Wochenplan gelten nur fuer den Tag, an dem gerendert wurde.
 (function(){{var c=document.querySelector('.today');if(!c)return;
 var t=new Date(),iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
-if(c.dataset.day!==iso)c.querySelector('.today-stale').hidden=false;}})();
+if(c.dataset.day!==iso)document.querySelectorAll('.today-stale').forEach(function(p){{p.hidden=false;}});}})();
 // Countdown live rechnen – sonst bleibt er bei ausbleibendem Sync auf dem Render-Tag stehen.
 (function(){{var e=document.querySelector('.count[data-race]');if(!e)return;
 var r=e.dataset.race.split('-'),t=new Date(),

@@ -192,11 +192,12 @@ ul.pgood li::marker{color:#1f9d6b} ul.ptodo li::marker{color:#d9971a}
           <div><b>5</b><span>Tage bis zur Periode<br>(~2026-12-14)</span></div>
           <div><b>11</b><span>Tage bis zum nächsten<br>Follikel-Fenster</span></div>
         </div>
+        <p class="today-stale" hidden>Zyklusstand vom 09.12. – Phase und Tage sind inzwischen weitergelaufen, aktuell wieder nach dem nächsten Sync.</p>
       </section>
 
   <section>
     <h2>Diese Woche</h2>
-    <ul class='week'><li>2 lockere Läufe (124–144 bpm) – Tempo bewusst rausnehmen.</li><li>Distanz wie sonst, aber ruhiger; ein höherer Puls ist völlig ok.</li><li>Kein Tempo-Training nötig – ruhig und gleichmäßig reicht.</li></ul><p class="outlook">🌱 In ~11 Tagen beginnt dein Follikel-Fenster – <b>dann</b> legen wir den längeren Lauf und die erste Steigerung hin.</p>
+    <ul class='week'><li>2 lockere Läufe (124–144 bpm) – Tempo bewusst rausnehmen.</li><li>Distanz wie sonst, aber ruhiger; ein höherer Puls ist völlig ok.</li><li>Kein Tempo-Training nötig – ruhig und gleichmäßig reicht.</li></ul><p class="outlook">🌱 In ~11 Tagen beginnt dein Follikel-Fenster – <b>dann</b> legen wir den längeren Lauf und die erste Steigerung hin.</p><p class="today-stale" hidden>Wochenplan vom 09.12. – passt eventuell nicht mehr zu deiner aktuellen Phase.</p>
   </section>
 
   
@@ -574,10 +575,10 @@ ist eine grobe Faustregel (~90 % der Schwellengeschwindigkeit) und setzt passend
   <footer>Automatisch aus Garmin &amp; Natural Cycles · Stand 2026-12-09 08:45</footer>
 </div>
 <script>
-// Tagesempfehlung gilt nur fuer den Tag, an dem gerendert wurde.
+// Tagesempfehlung, Zyklusstand und Wochenplan gelten nur fuer den Tag, an dem gerendert wurde.
 (function(){var c=document.querySelector('.today');if(!c)return;
 var t=new Date(),iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
-if(c.dataset.day!==iso)c.querySelector('.today-stale').hidden=false;})();
+if(c.dataset.day!==iso)document.querySelectorAll('.today-stale').forEach(function(p){p.hidden=false;});})();
 // Countdown live rechnen – sonst bleibt er bei ausbleibendem Sync auf dem Render-Tag stehen.
 (function(){var e=document.querySelector('.count[data-race]');if(!e)return;
 var r=e.dataset.race.split('-'),t=new Date(),
