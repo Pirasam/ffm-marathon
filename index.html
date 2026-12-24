@@ -2840,12 +2840,12 @@ window.GARMIN_DATA = {
       <div style="background:#fff;border:1px solid #e5e0f0;border-radius:8px;padding:10px;">
         <div style="font-size:9px;color:#999;text-transform:uppercase;letter-spacing:.07em;margin-bottom:3px;">Body Battery</div>
         <div id="gd-bb" style="font-size:18px;font-weight:700;color:#1a1a2e;">–</div>
-        <div style="font-size:10px;color:#999;">morgens</div>
+        <div id="gd-bb-sub" style="font-size:10px;color:#999;">morgens</div>
       </div>
       <div style="background:#fff;border:1px solid #e5e0f0;border-radius:8px;padding:10px;">
         <div style="font-size:9px;color:#999;text-transform:uppercase;letter-spacing:.07em;margin-bottom:3px;">Readiness</div>
         <div id="gd-ready" style="font-size:18px;font-weight:700;color:#1a1a2e;">–</div>
-        <div style="font-size:10px;color:#999;">heute</div>
+        <div id="gd-ready-sub" style="font-size:10px;color:#999;">heute</div>
       </div>
       <div style="background:#fff;border:1px solid #e5e0f0;border-radius:8px;padding:10px;">
         <div style="font-size:9px;color:#999;text-transform:uppercase;letter-spacing:.07em;margin-bottom:3px;">Ruhepuls</div>
@@ -8495,7 +8495,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     const ud=g.updated?new Date(g.updated+'T00:00:00'):null;
     const recToday=!ud||ud.toDateString()===nd.toDateString();
     const recD=recToday?nd:ud;
-    document.getElementById('gd-rec-date').textContent=`${recToday?'Heute':'Empfehlung vom'} · ${dn[recD.getDay()]}, ${recD.getDate()}. ${mn[recD.getMonth()]}`;
+    document.getElementById('gd-rec-date').textContent=`${recToday?'Heute ·':'Empfehlung vom'} ${dn[recD.getDay()]}, ${recD.getDate()}. ${mn[recD.getMonth()]}`;
     const iMap={Leicht:['rgba(0,230,118,0.12)','#00a855'],Mittel:['rgba(139,92,246,0.12)','#7c3aed'],Hart:['rgba(255,107,87,0.12)','#d94f38'],Ruhe:['rgba(139,92,246,0.12)','#7c3aed'],Genesung:['rgba(255,107,87,0.12)','#b33d28']};
     const[bgc,tc]=iMap[g.training_intensity]||iMap.Mittel;
     const b=document.getElementById('gd-rec-badge');b.textContent=g.training_intensity||'Mittel';b.style.background=bgc;b.style.color=tc;
@@ -8512,6 +8512,8 @@ document.addEventListener('DOMContentLoaded',()=>{
         const t=new Date(); t.setHours(0,0,0,0);
         const age=Math.round((t-dd)/864e5);
         const fmt=dd.getDate()+'.'+(dd.getMonth()+1)+'.';
+        // Kacheln nicht mit "heute"/"morgens" beschriften, wenn die Werte älter sind.
+        if(age>0){document.getElementById('gd-ready-sub').textContent=`vom ${fmt}`;document.getElementById('gd-bb-sub').textContent=`morgens, ${fmt}`;}
         if(age<=0){el.textContent=`Garmin-Daten von heute (${fmt})`;el.style.color='#bbb';}
         else if(age===1){el.textContent=`Garmin-Daten von gestern (${fmt})`;el.style.color='#bbb';}
         else{el.innerHTML=`<span style="color:#d94f38;font-weight:600;">⚠ Garmin-Daten ${age} Tage alt (${fmt})</span> – Sync liefert nichts mehr, siehe README`;}
