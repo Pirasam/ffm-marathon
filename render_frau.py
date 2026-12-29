@@ -420,10 +420,13 @@ def _today_card(m, hist, cycle, hz, today):
         if rhr_d >= 6 + tol: red.append(f"Ruhepuls {rhr} (+{rhr_d:g} über deinem Normalwert)")
         elif rhr_d >= 3 + tol: yellow.append(f"Ruhepuls leicht erhöht ({rhr}, +{rhr_d:g})")
         else: reasons.append(f"Ruhepuls {rhr} – normal für dich")
+    # Garmins Status bewertet den 7-Tage-Schnitt, nicht die letzte Nacht.
+    hrv_7d = m.get("hrv_weekly_avg")
+    hrv_txt = f"7-Tage-Schnitt {hrv_7d} ms" if hrv_7d is not None else f"{m.get('hrv_value')} ms"
     if hrv_st in ("LOW", "POOR"):
-        red.append(f"HRV niedrig ({m.get('hrv_value')} ms)")
+        red.append(f"HRV niedrig ({hrv_txt})")
     elif hrv_st == "UNBALANCED" and not luteal:
-        yellow.append(f"HRV unausgeglichen ({m.get('hrv_value')} ms)")
+        yellow.append(f"HRV unausgeglichen ({hrv_txt})")
     elif m.get("hrv_value") is not None:
         reasons.append(f"HRV {m.get('hrv_value')} ms – im grünen Bereich" if hrv_st == "BALANCED"
                        else f"HRV {m.get('hrv_value')} ms – in der Lutealphase normal niedriger")
