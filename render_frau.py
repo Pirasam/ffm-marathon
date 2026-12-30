@@ -571,7 +571,7 @@ def _progress_card(m, hist, hz, today):
         good.append(f"Konstanz: in {good_weeks} der letzten 8 Wochen {r['runs']}+ Läufe – genau das bringt dich an den Tegernsee.")
     else:
         todo.append(f"Konstanz ist der größte Hebel: nur {good_weeks} von 8 Wochen hatten {r['runs']} Läufe "
-                    f"(Ø {_de(runs_4)}/Woche). Zwei feste Lauftermine in den Kalender – z.B. Di + Sa – "
+                    f"(letzte 4 Wochen: Ø {_de(runs_4)}/Woche). Zwei feste Lauftermine in den Kalender – z.B. Di + Sa – "
                     "und den zweiten Lauf notfalls nur 3 km kurz halten.")
     if longest28 >= long_t - 0.5:
         good.append(f"Langer Lauf: {longest28:g} km in den letzten 4 Wochen – im Plan (Ziel jetzt ~{long_t:g} km).")
