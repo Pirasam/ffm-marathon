@@ -8306,7 +8306,8 @@ let activeWeek = 0;
 let dayStatus = JSON.parse(localStorage.getItem('dayStatus')||'{}');
 function saveState(){localStorage.setItem('dayStatus',JSON.stringify(dayStatus));}
 
-function daysUntilMarathon(){const t=new Date();t.setHours(0,0,0,0);return Math.ceil((MARATHON-t)/(864e5));}
+// round statt ceil: MARATHON ist UTC-Mitternacht, t lokale – ceil ergab in Deutschland einen Tag zu viel.
+function daysUntilMarathon(){const t=new Date();t.setHours(0,0,0,0);return Math.round((MARATHON-t)/(864e5));}
 function getCurrentWeek(){
   const t=new Date();t.setHours(0,0,0,0);
   let cur=0;
@@ -8450,8 +8451,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     }
 
     // Countdown
-    const now2=new Date();now2.setHours(0,0,0,0);
-    document.getElementById('gd-countdown').textContent=`Frankfurt Marathon · 31. Oktober 2027 · noch ${Math.ceil((MARATHON-now2)/864e5)} Tage`;
+    document.getElementById('gd-countdown').textContent=`Frankfurt Marathon · 31. Oktober 2027 · noch ${daysUntilMarathon()} Tage`;
 
     // Gauge
     if(typeof Chart!=='undefined'){

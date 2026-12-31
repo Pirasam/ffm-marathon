@@ -229,6 +229,7 @@ ul.pgood li::marker{color:#1f9d6b} ul.ptodo li::marker{color:#d9971a}
   <section class="progress">
     <h2>Dein Fortschritt</h2>
     <p class="p-sub">Phase „Basis &amp; Rhythmus“ · Ziel: 2 Läufe/Woche, langer Lauf ~6 km</p>
+    <p class="today-stale" hidden>Auswertung vom 09.12. – Phase und Wochenwerte aktualisieren sich mit dem nächsten Sync.</p>
     <div class="chips"><div class="chip"><span>Läufe/Woche</span><b>0,8</b></div><div class="chip"><span>km/Woche</span><b>3</b></div><div class="chip"><span>Längster (4 Wo.)</span><b>5.2 km</b></div><div class="chip"><span>Effizienz</span><b>+0 %</b></div></div>
     <div class="pweeks" title="Läufe pro Woche, letzte 8 Wochen"><div class="pw"><div class="pw-bar" style="height:100%;background:#1f9d6b"></div><span>3</span></div><div class="pw"><div class="pw-bar" style="height:35%;background:#d9971a"></div><span>1</span></div><div class="pw"><div class="pw-bar" style="height:70%;background:#1f9d6b"></div><span>2</span></div><div class="pw"><div class="pw-bar" style="height:70%;background:#1f9d6b"></div><span>2</span></div><div class="pw"><div class="pw-bar" style="height:35%;background:#d9971a"></div><span>1</span></div><div class="pw"><div class="pw-bar" style="height:35%;background:#d9971a"></div><span>1</span></div><div class="pw"><div class="pw-bar" style="height:0%;background:#ece4ee"></div><span>0</span></div><div class="pw"><div class="pw-bar" style="height:35%;background:#d9971a"></div><span>1</span></div></div>
     <div class="pw-cap">Läufe pro Woche · letzte 8 Wochen (grün = Ziel erreicht)</div>
@@ -541,23 +542,23 @@ ist eine grobe Faustregel (~90 % der Schwellengeschwindigkeit) und setzt passend
   <section>
     <h2>Der Weg zum Halbmarathon</h2>
     
-        <div class="road road-active">
-          <div class="road-span">Nov – Dez 2026 · jetzt</div>
+        <div class="road road-active" data-until="2026-12-31">
+          <div class="road-span">Nov – Dez 2026<span class="road-now"> · jetzt</span></div>
           <div class="road-phase">Basis &amp; Rhythmus</div>
           <div class="road-goal">2 Läufe pro Woche als feste Gewohnheit. Alles locker (Z2), der lange Lauf wächst auf ~9 km. Wichtigstes Ziel: der Zyklus wirft dich nicht mehr raus.</div>
         </div>
-        <div class="road ">
-          <div class="road-span">Jan – Mär 2027</div>
+        <div class="road " data-until="2027-03-31">
+          <div class="road-span">Jan – Mär 2027<span class="road-now" hidden> · jetzt</span></div>
           <div class="road-phase">Ausdauer</div>
           <div class="road-goal">2, gern 3 Läufe pro Woche. Langer Lauf auf 12 km. Am Ende lockerer Läufe ein paar kurze Steigerungen – immer ins Follikel-Fenster gelegt.</div>
         </div>
-        <div class="road ">
-          <div class="road-span">Apr – Jun 2027</div>
+        <div class="road " data-until="2027-06-30">
+          <div class="road-span">Apr – Jun 2027<span class="road-now" hidden> · jetzt</span></div>
           <div class="road-phase">Aufbau</div>
           <div class="road-goal">3 Läufe pro Woche. Langer Lauf auf 16 km. 1× pro Woche ein ruhiger Tempo-Reiz (im Follikel-Fenster), Deload in der späten Lutealphase.</div>
         </div>
-        <div class="road ">
-          <div class="road-span">Jul – 19. Sep 2027</div>
+        <div class="road " data-until="2027-09-19">
+          <div class="road-span">Jul – 19. Sep 2027<span class="road-now" hidden> · jetzt</span></div>
           <div class="road-phase">Halbmarathon-Block &amp; Taper</div>
           <div class="road-goal">Längste Läufe 18–19 km, Renntempo-Abschnitte üben, Läufe bei Sommerhitze früh legen. Die letzten 2 Wochen Taper – am 19.9. frisch an den Tegernsee.</div>
         </div>
@@ -584,6 +585,10 @@ if(c.dataset.day!==iso)document.querySelectorAll('.today-stale').forEach(functio
 var r=e.dataset.race.split('-'),t=new Date(),
 d=Math.round((Date.UTC(+r[0],r[1]-1,+r[2])-Date.UTC(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);
 document.getElementById('cd-days').textContent=d;document.getElementById('cd-weeks').textContent=Math.floor(d/7);})();
+// Aktive Phase im Fahrplan ebenso live markieren (Phasenwechsel ohne neuen Sync).
+(function(){var t=new Date(),iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0'),found=false;
+document.querySelectorAll('.road[data-until]').forEach(function(r){var a=!found&&iso<=r.dataset.until;if(a)found=true;
+r.classList.toggle('road-active',a);r.querySelector('.road-now').hidden=!a;});})();
 </script>
 </body>
 </html>

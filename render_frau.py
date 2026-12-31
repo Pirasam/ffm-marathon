@@ -292,8 +292,8 @@ def build_html(data):
         if is_active:
             active_found = True
         road += f"""
-        <div class="road {'road-active' if is_active else ''}">
-          <div class="road-span">{esc(r['span'])}{' · jetzt' if is_active else ''}</div>
+        <div class="road {'road-active' if is_active else ''}" data-until="{r['active_until'].isoformat()}">
+          <div class="road-span">{esc(r['span'])}<span class="road-now"{'' if is_active else ' hidden'}> · jetzt</span></div>
           <div class="road-phase">{esc(r['phase'])}</div>
           <div class="road-goal">{esc(r['goal'])}</div>
         </div>"""
@@ -626,6 +626,7 @@ def _progress_card(m, hist, hz, today):
   <section class="progress">
     <h2>Dein Fortschritt</h2>
     <p class="p-sub">Phase „{esc(r['phase'])}“ · Ziel: {r['runs']} Läufe/Woche, langer Lauf ~{long_t:g} km</p>
+    <p class="today-stale" hidden>Auswertung vom {today.strftime('%d.%m.')} – Phase und Wochenwerte aktualisieren sich mit dem nächsten Sync.</p>
     <div class="chips">{kpis}</div>
     <div class="pweeks" title="Läufe pro Woche, letzte 8 Wochen">{bars}</div>
     <div class="pw-cap">Läufe pro Woche · letzte 8 Wochen (grün = Ziel erreicht)</div>
@@ -893,6 +894,10 @@ if(c.dataset.day!==iso)document.querySelectorAll('.today-stale').forEach(functio
 var r=e.dataset.race.split('-'),t=new Date(),
 d=Math.round((Date.UTC(+r[0],r[1]-1,+r[2])-Date.UTC(t.getFullYear(),t.getMonth(),t.getDate()))/864e5);
 document.getElementById('cd-days').textContent=d;document.getElementById('cd-weeks').textContent=Math.floor(d/7);}})();
+// Aktive Phase im Fahrplan ebenso live markieren (Phasenwechsel ohne neuen Sync).
+(function(){{var t=new Date(),iso=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0'),found=false;
+document.querySelectorAll('.road[data-until]').forEach(function(r){{var a=!found&&iso<=r.dataset.until;if(a)found=true;
+r.classList.toggle('road-active',a);r.querySelector('.road-now').hidden=!a;}});}})();
 </script>
 </body>
 </html>"""
